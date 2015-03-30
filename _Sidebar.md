@@ -112,7 +112,7 @@
 
 [심병(審病)](https://github.com/pinedance/bogam/wiki/C잡병01_02審病.md)
 
-[[변증(辨證)|wiki/C잡병01_03辨證.md]]
+[[변증(辨證)|C잡병01_03辨證.md]]
 
 [진맥(診脉)](C잡병01_04診脈.md)
 
